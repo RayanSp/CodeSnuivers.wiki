@@ -37,4 +37,9 @@ Om merge conflicten te voorkomen, ben ik mijn taak eerste wezen bouwen in CodePe
 # Testen
 Iedereen was al erg snel met zijn taak, in de eerste week zijn wij al begonnen met het testen van ons eindresultaat en dit pakte goed uit. Onze inspiratie was daarna erg laag en we konden niet echt meer iets verzinnen om toe te voegen. In de tweede week van onze deadline zijn we vooral bezig geweest met ons eigen visitekaartje. Hier nogmaals de link van ons eindresultaat: https://codesnuivers.student.fdnd.nl/
 
-
+## Media-query uitleg
+Ik heb geleerd wat een media-query inhoud. Op onze Squad Page zorgt de media-query ervoor dat onze laptop veranderd in een tablet of telefoon als het scherm, waarop onze squad page bezocht wordt, niet breder is dan een x aantal pixels. Hier een foto van de code en het resultaat: 
+<img width="335" alt="Schermafbeelding 2022-09-23 om 12 52 30" src="https://user-images.githubusercontent.com/112861069/191945459-1f63be3b-c5c4-4401-92d8-d88c2a703f06.png">
+<img width="1016" alt="Schermafbeelding 2022-09-23 om 12 53 02" src="https://user-images.githubusercontent.com/112861069/191945639-d19d7570-7d43-4b3d-b4df-6c1b3e1b1605.png">
+<img width="751" alt="Schermafbeelding 2022-09-23 om 12 53 22" src="https://user-images.githubusercontent.com/112861069/191945655-89e0657a-58ef-4662-8e36-b5ce7b345840.png">
+<img width="402" alt="Schermafbeelding 2022-09-23 om 12 53 29" src="https://user-images.githubusercontent.com/112861069/191945672-1597fc14-a9b5-48c2-b1ba-97e1aef9ee7e.png">
