@@ -9,7 +9,7 @@ Zelf ben ik aan de slag gegaan met de keys die je op de bovenstaande website zie
 Wij zijn gestart met het opzoeken van random websites om inspiratie op te doen voor onze Squad Page, hier zijn we niet zo lang mee bezig geweest gezien we allemaal wel meerdere ideeën hadden. 
 
 # Ontwerpen
-We zijn toen doorgegaan met het ontwerpen, ieder lid van onze groep heeft meerdere schetsen gemaakt met ideeën voor onze Squad Page. Hieronder zie je mijn schetsen: (Hier komen 4 foto's van mijn schetsen
+We zijn toen doorgegaan met het ontwerpen, ieder lid van onze groep heeft meerdere schetsen gemaakt met ideeën voor onze Squad Page. Hieronder zie je mijn schetsen:
 ![Foto 23-09-2022 11 46 57](https://user-images.githubusercontent.com/112861069/191938303-51b2624c-9350-479e-b0ac-cea62e7b53a8.jpg)
 ![Foto 23-09-2022 11 47 00](https://user-images.githubusercontent.com/112861069/191938319-8141d109-7fb3-42e7-b771-bd3fcf25b37b.jpg)
 ![Foto 23-09-2022 11 47 09](https://user-images.githubusercontent.com/112861069/191938338-17c023c2-137f-4a0d-8e43-31668d7b0c2e.jpg)
@@ -20,6 +20,8 @@ Al snel kozen wij het idee van Luciano, hij had een laptop ontwerp waar we ieder
 
 # Bouwen
 Dus zijn we begonnen met het na bouwen van een laptop. Luciano en ik gingen met de keys op het toetsenbord aan de slag, wij hebben een effect gemaakt in css, op het moment dat je op een key drukt op de website, stuitert die voor enkele milliseconde naar beneden. Dit om te laten zien dat ons toetsenbord "werkend" is. Hier heb ik vooraf nog een schets van gemaakt, zie de onderstaande foto. 
+![Foto 23-09-2022 12 05 07](https://user-images.githubusercontent.com/112861069/191938593-d8e018ba-3c00-4667-886a-e8c70fe7d0ec.jpg)
+
 
 Het bouwen hiervan ging best snel, binnen een dag waren wij hier al klaar mee. Ik ben toen in mijn eentje verder gegaan met mijn andere taak. Dat was de verlichting van de keys, een soort gaming keyboard. De bedoeling is dat de keys linear een verloop krijgt van 4 kleuren. Ik heb hier meerdere video's voor gekeken en een aantal websites bezocht. In codepen ben ik toen begonnen met de code te typen, hopend dat het meteen zou werken. Maar dat ging niet, ik liep tegen een aantal obstakels aan. Ik heb de code een beetje aangepast op gevoel en ineens deed hij het. De code ziet er zo uit; 
 <img width="788" alt="Schermafbeelding 2022-09-23 om 11 53 56" src="https://user-images.githubusercontent.com/112861069/191936054-3a55a056-acc5-47c9-b2b7-2d122c772ef7.png">
