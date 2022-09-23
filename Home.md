@@ -17,6 +17,8 @@ Al snel kozen wij het idee van Luciano, hij had een laptop ontwerp waar we ieder
 Dus zijn we begonnen met het na bouwen van een laptop. Luciano en ik gingen met de keys op het toetsenbord aan de slag, wij hebben een effect gemaakt in css, op het moment dat je op een key drukt op de website, stuitert die voor enkele milliseconde naar beneden. Dit om te laten zien dat ons toetsenbord "werkend" is. Hier heb ik vooraf nog een schets van gemaakt, zie de onderstaande foto. 
 
 Het bouwen hiervan ging best snel, binnen een dag waren wij hier al klaar mee. Ik ben toen in mijn eentje verder gegaan met mijn andere taak. Dat was de verlichting van de keys, een soort gaming keyboard. De bedoeling is dat de keys linear een verloop krijgt van 4 kleuren. Ik heb hier meerdere video's voor gekeken en een aantal websites bezocht. In codepen ben ik toen begonnen met de code te typen, hopend dat het meteen zou werken. Maar dat ging niet, ik liep tegen een aantal obstakels aan. Ik heb de code een beetje aangepast op gevoel en ineens deed hij het. De code ziet er zo uit; 
+<img width="788" alt="Schermafbeelding 2022-09-23 om 11 53 56" src="https://user-images.githubusercontent.com/112861069/191936054-3a55a056-acc5-47c9-b2b7-2d122c772ef7.png">
+
 
 # Integreren
 
