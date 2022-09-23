@@ -10,6 +10,11 @@ Wij zijn gestart met het opzoeken van random websites om inspiratie op te doen v
 
 # Ontwerpen
 We zijn toen doorgegaan met het ontwerpen, ieder lid van onze groep heeft meerdere schetsen gemaakt met ideeën voor onze Squad Page. Hieronder zie je mijn schetsen: (Hier komen 4 foto's van mijn schetsen
+![Foto 23-09-2022 11 46 57](https://user-images.githubusercontent.com/112861069/191938303-51b2624c-9350-479e-b0ac-cea62e7b53a8.jpg)
+![Foto 23-09-2022 11 47 00](https://user-images.githubusercontent.com/112861069/191938319-8141d109-7fb3-42e7-b771-bd3fcf25b37b.jpg)
+![Foto 23-09-2022 11 47 09](https://user-images.githubusercontent.com/112861069/191938338-17c023c2-137f-4a0d-8e43-31668d7b0c2e.jpg)
+![Foto 23-09-2022 11 47 15](https://user-images.githubusercontent.com/112861069/191938353-dd54f6d9-8b9a-4992-af09-497757aa0433.jpg)
+
 
 Al snel kozen wij het idee van Luciano, hij had een laptop ontwerp waar we iedereen zijn visitekaartje via een searchbar konden opzoeken. 
 
