@@ -25,6 +25,10 @@ Dus zijn we begonnen met het na bouwen van een laptop. Luciano en ik gingen met 
 Het bouwen hiervan ging best snel, binnen een dag waren wij hier al klaar mee. Ik ben toen in mijn eentje verder gegaan met mijn andere taak. Dat was de verlichting van de keys, een soort gaming keyboard. De bedoeling is dat de keys linear een verloop krijgt van 4 kleuren. Ik heb hier meerdere video's voor gekeken en een aantal websites bezocht. In codepen ben ik toen begonnen met de code te typen, hopend dat het meteen zou werken. Maar dat ging niet, ik liep tegen een aantal obstakels aan. Ik heb de code een beetje aangepast op gevoel en ineens deed hij het. De code ziet er zo uit; 
 <img width="788" alt="Schermafbeelding 2022-09-23 om 11 53 56" src="https://user-images.githubusercontent.com/112861069/191936054-3a55a056-acc5-47c9-b2b7-2d122c772ef7.png">
 
+En hier is nog de code van Luciano en mij, op het moment dat je op een toets druk verschuift die naar beneden. De code ziet er zo uit
+<img width="298" alt="Schermafbeelding 2022-09-23 om 12 11 32" src="https://user-images.githubusercontent.com/112861069/191939221-1226560c-a745-4aca-b194-5c3472b22a38.png">
+:
+
 
 # Integreren
 Om merge conflicten te voorkomen, ben ik mijn taak eerste wezen bouwen in CodePen totdat deze volledig werkte. Op het moment dat niemand anders bezig was heb ik hem in ons VSC bestand geplakt en gepushed via GitHub. 
