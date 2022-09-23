@@ -49,3 +49,9 @@ Ik heb geleerd wat een media-query inhoud. Op onze Squad Page zorgt de media-que
 <img width="1016" alt="Schermafbeelding 2022-09-23 om 12 53 02" src="https://user-images.githubusercontent.com/112861069/191945639-d19d7570-7d43-4b3d-b4df-6c1b3e1b1605.png">
 <img width="751" alt="Schermafbeelding 2022-09-23 om 12 53 22" src="https://user-images.githubusercontent.com/112861069/191945655-89e0657a-58ef-4662-8e36-b5ce7b345840.png">
 <img width="402" alt="Schermafbeelding 2022-09-23 om 12 53 29" src="https://user-images.githubusercontent.com/112861069/191945672-1597fc14-a9b5-48c2-b1ba-97e1aef9ee7e.png">
+
+
+## breakdown schets met CSS pseudeo-code
+
+Hier zie je foto van de breakdown schets, ik ben vooral bezig geweest met de <h1. In CCS heb ik bij H1 aanpassingen gedaan zodat de keys werkend zijn met de kleurverlichting. Een foto hiervan heb ik hierboven al geplakt met de bijpassende uitleg. 
+![Foto 23-09-2022 12 59 12](https://user-images.githubusercontent.com/112861069/191946770-2cdfdce6-d74c-4417-bfa5-3ccce5f7b95e.jpg)
