@@ -37,6 +37,11 @@ Om merge conflicten te voorkomen, ben ik mijn taak eerste wezen bouwen in CodePe
 # Testen
 Iedereen was al erg snel met zijn taak, in de eerste week zijn wij al begonnen met het testen van ons eindresultaat en dit pakte goed uit. Onze inspiratie was daarna erg laag en we konden niet echt meer iets verzinnen om toe te voegen. In de tweede week van onze deadline zijn we vooral bezig geweest met ons eigen visitekaartje. Hier nogmaals de link van ons eindresultaat: https://codesnuivers.student.fdnd.nl/
 
+## Teamcanvas foto
+
+![Foto 23-09-2022 12 36 36 (1)](https://user-images.githubusercontent.com/112861069/191946047-25ca680b-ebf3-4738-be7c-fe098a2d0e33.jpg)
+
+
 ## Media-query uitleg
 Ik heb geleerd wat een media-query inhoud. Op onze Squad Page zorgt de media-query ervoor dat onze laptop veranderd in een tablet of telefoon als het scherm, waarop onze squad page bezocht wordt, niet breder is dan een x aantal pixels. Hier een foto van de code en het resultaat: 
 
