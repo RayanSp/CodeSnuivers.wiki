@@ -21,9 +21,9 @@ Het bouwen hiervan ging best snel, binnen een dag waren wij hier al klaar mee. I
 
 
 # Integreren
-
+Om merge conflicten te voorkomen, ben ik mijn taak eerste wezen bouwen in CodePen totdat deze volledig werkte. Op het moment dat niemand anders bezig was heb ik hem in ons VSC bestand geplakt en gepushed via GitHub. 
 
 # Testen
-
+Iedereen was al erg snel met zijn taak, in de eerste week zijn wij al begonnen met het testen van ons eindresultaat en dit pakte goed uit. Onze inspiratie was daarna erg laag en we konden niet echt meer iets verzinnen om toe te voegen. In de tweede week van onze deadline zijn we vooral bezig geweest met ons eigen visitekaartje. Hier nogmaals de link van ons eindresultaat: https://codesnuivers.student.fdnd.nl/
 
 
